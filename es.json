@@ -1,0 +1,13 @@
+{
+  "dir": "ltr",
+  "name": "Español",
+  "nav_home": "Inicio",
+  "nav_about": "Nosotros",
+  "nav_services": "Servicios",
+  "nav_portfolio": "Proyectos",
+  "nav_pricing": "Precios",
+  "nav_contact": "Contacto",
+  "contact": "Contáctanos",
+  "theme_light": "Modo claro",
+  "theme_dark": "Modo oscuro"
+}
