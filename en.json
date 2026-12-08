@@ -1,0 +1,13 @@
+{
+  "dir": "ltr",
+  "name": "English",
+  "nav_home": "Home",
+  "nav_about": "About",
+  "nav_services": "Services",
+  "nav_portfolio": "Work",
+  "nav_pricing": "Pricing",
+  "nav_contact": "Contact",
+  "contact": "Contact us",
+  "theme_light": "Light mode",
+  "theme_dark": "Dark mode"
+}
