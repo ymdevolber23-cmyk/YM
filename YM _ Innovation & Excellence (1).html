@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YM | Innovation & Excellence</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b1a33;--bg2:#10244a;--card:#14294f;--ink:#e9eefb;--mut:#a9b6d3;--gold:#c9a44c;--gold2:#8f6f2a;--line:#c9a44c33;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:70px;height:auto}*{box-sizing:border-box}
+body{margin:0;font-family:'Cairo',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+.w{max-width:1050px;margin:auto;padding:0 18px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:60px;gap:10px}
+.logo{font-weight:800;font-size:26px;color:var(--gold);letter-spacing:2px}
+nav a{color:var(--ink);text-decoration:none;margin-inline-start:14px;font-size:14px}
+select{background:var(--card);color:var(--ink);border:1px solid var(--gold);border-radius:8px;padding:5px;font-family:inherit;max-width:130px}
+#st{display:none;text-align:center;background:var(--gold2);color:#fff;padding:6px;font-size:14px}
+.hero{padding:70px 0 50px;text-align:center;background:linear-gradient(180deg,var(--bg2),var(--bg))}
+.hero h1{font-size:clamp(28px,6vw,50px);margin:0 0 10px;font-weight:800}.hero h1 span{color:var(--gold)}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto 24px;font-size:18px}
+.tag{color:var(--gold);letter-spacing:2px;font-size:13px;direction:ltr}
+.btn{display:inline-block;padding:11px 26px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#fff;font-weight:700;text-decoration:none;margin:4px}
+.btn.o{background:none;border:1.5px solid var(--gold);color:var(--gold)}
+section{padding:42px 0}h2{font-size:28px;margin:0 0 6px;text-align:center}
+.sub{text-align:center;color:var(--mut);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0;font-size:18px}.card p{margin:6px 0 0;font-size:15px;color:var(--mut)}
+.box{background:var(--bg2);border-inline-start:4px solid var(--gold);border-radius:12px;padding:14px 18px;margin:18px 0}
+.price{display:inline-block;margin-bottom:6px;padding:0 14px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#fff;font-weight:800;font-size:19px;direction:ltr}
+.tw{overflow-x:auto;border-radius:14px;border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:560px}
+th{background:var(--bg2);color:var(--gold);text-align:start;padding:10px 14px}
+td{padding:10px 14px;border-top:1px solid var(--line);font-size:15px;vertical-align:top}
+td.p{font-weight:800;direction:ltr;white-space:nowrap;color:var(--gold);text-align:start}
+h3.g{color:var(--gold);font-size:22px;margin:30px 0 12px}
+a.l{color:var(--gold);word-break:break-all}
+.c{background:var(--bg2);border-radius:22px;padding:30px;text-align:center}
+.num{font-size:34px;font-weight:800;color:var(--gold);direction:ltr;display:block;margin:4px 0 14px}
+#ai{position:fixed;inset-inline-start:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:9}
+#ai>button{width:58px;height:58px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--gold),var(--gold2));color:#fff;font-size:26px;cursor:pointer;box-shadow:0 6px 20px #0009}
+#ap{display:none;position:absolute;bottom:70px;inset-inline-start:0;width:min(360px,calc(100vw - 32px));height:min(480px,65vh);background:var(--bg2);border:1px solid var(--gold);border-radius:16px;flex-direction:column;overflow:hidden}
+#ap.o{display:flex}
+#ah{padding:10px 14px;background:var(--card);color:var(--gold);font-weight:700;display:flex;justify-content:space-between;align-items:center}
+#ah button{background:none;border:0;color:var(--ink);font-size:18px;cursor:pointer}
+#am{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px}
+.m{padding:8px 12px;border-radius:12px;max-width:88%;white-space:pre-wrap;font-size:14px;line-height:1.7}
+.m.u{background:var(--gold2);align-self:flex-end;color:#fff}.m.a{background:var(--card);align-self:flex-start}
+#ac{display:flex;flex-wrap:wrap;gap:6px;padding:0 12px 8px}
+#ac button{background:none;border:1px solid var(--gold);color:var(--gold);border-radius:14px;padding:3px 10px;font-family:inherit;font-size:12px;cursor:pointer}
+#af{display:flex;gap:6px;padding:8px;border-top:1px solid var(--line)}
+#af input{flex:1;min-width:0;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:8px;font-family:inherit}
+#af button{background:var(--gold);color:#fff;border:0;border-radius:10px;padding:0 14px;font-family:inherit;font-weight:700;cursor:pointer}
+:root[data-theme="light"]{color-scheme:light;--bg:#f6f3ea;--bg2:#ece6d3;--card:#fff;--ink:#0b1a33;--mut:#4a5a7a;--line:#c9a44c66}
+:root[data-theme="light"] :is(th,h3.g,.logo,td.p,.tag,a.l,.num,#ah,.btn.o,#ac button,nav a.on,.hero h1 span){color:var(--gold2)}
+#th{background:var(--card);border:1px solid var(--gold);border-radius:8px;padding:3px 8px;cursor:pointer;font-size:16px}
+footer{text-align:center;padding:24px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+#nv{flex:1;display:flex;overflow-x:auto;white-space:nowrap;scrollbar-width:none;padding:0 6px}
+[data-page]{display:none}[data-page].on{display:block}
+nav a{padding:4px 2px;border-bottom:2px solid transparent}nav a.on{color:var(--gold);font-weight:700;border-bottom-color:var(--gold)}
+</style>
+</head>
+<body>
+<header><div class="w"><nav>
+<div class="logo">YM</div>
+<div id="nv"></div>
+<button id="th" aria-label="Theme">☀️</button><select id="lg" aria-label="Language"></select>
+</nav></div></header>
+<div id="st" aria-live="polite"></div>
+<main id="app"></main>
+<footer><span data-t>© 2026 YM – Innovation & Excellence. هذه الصفحة تعريفية وتسويقية؛ الأسعار ومدد التنفيذ مبدئية وتحتاج اعتماداً نهائياً بعد تحديد نطاق كل مشروع.</span></footer>
+<script>
+const T=s=>`<span data-t>${s}</span>`;
+const rows=(a,f)=>a.map(f).join('');
+const tbl=(h,body)=>`<div class="tw"><table><tr>${h.map(x=>`<th>${T(x)}</th>`).join('')}</tr>${body}</table></div>`;
+const svc=[['صفحة هبوط','صفحة مركزة للتعريف أو الحملة أو جمع العملاء المحتملين.','$150','3–5 أيام','صفحة واحدة متجاوبة، أقسام تعريفية، CTA، نموذج تواصل، ونشر أساسي.'],
+['موقع تعريفي','موقع احترافي يعرض الشركة، الخدمات، الأعمال، ووسائل التواصل.','$300','7–10 أيام','حتى 5 صفحات، خدمات، أعمال، تواصل، تصميم متجاوب، وSEO أساسي.'],
+['منصة تعليمية','نظام أولي للدورات، المستخدمين، المحتوى، والمتابعة.','$1,200','21–35 يوماً','حسابات، دورات، دروس، متابعة تقدم، لوحة إدارة أولية، وهيكل قابل للتوسع.'],
+['متجر إلكتروني بسيط','عرض المنتجات، السلة، الطلب، ووسائل الدفع أو التواصل المناسبة.','$550','14–21 يوماً','حتى 30 منتجاً، تصنيفات، سلة، طلب، وإدارة أولية للمحتوى.'],
+['لوحة تحكم','واجهة لإدارة البيانات والحالات والتقارير حسب نشاط العميل.','$750','14–25 يوماً','حتى 5 وحدات تشغيل، حالات، جداول، Dashboard، وصلاحيات أولية.'],
+['تحسين سرعة الموقع','تحليل نقاط البطء وتنفيذ تحسينات عملية على الأداء.','$100','2–4 أيام','فحص الأداء، ضغط وتحسين الأصول، ترتيب التحميل، وتقرير قبل/بعد.'],
+['تصحيح أكواد','تشخيص الأخطاء وإصلاح المشكلات الظاهرة أو البرمجية.','$75','1–3 أيام','تشخيص خطأ أو مجموعة أخطاء محددة، إصلاح، واختبار أساسي.']];
+const demo=[['Fixly Operations','الصيانة والخدمات الميدانية','إدارة البلاغات، الفنيين، المناطق، SLA، التوثيق، ووضع الفني على الهاتف.','يعرض مشكلة تشغيلية مباشرة','https://ymdevolber23-cmyk.github.io/fixly_operations/'],
+['SouqFlow','المشتريات والعمليات المؤسسية','طلبات الشراء، الموردون، العروض، المقارنة، الموافقات، والتقارير.','يثبت بناء Workflow متعدد المراحل','https://ymdevolber23-cmyk.github.io/souqFlow_b2b/'],
+['Nabd Business','الخدمات وإدارة العملاء','المواعيد، العملاء، الخدمات، الموظفون، والتقارير اليومية.','يعرض أنظمة الإدارة اليومية','https://ymdevolber23-cmyk.github.io/nabd---business-/']];
+const edu=[['وحدة اختبارات بسيطة','$120','أسئلة ونتيجة أولية.'],['شهادة إتمام','$90','قالب شهادة وتوليد أساسي.'],['بوابة دفع أو اشتراك','$250','حسب مزود الدفع والربط المطلوب.'],['صلاحيات متقدمة','$150','أدوار إضافية وقواعد وصول.'],['تطبيق هاتف','+$600','يحتاج تحديد المنصة والوظائف.']];
+const dash=[['وحدة إضافية','$100','لكل وحدة واضحة خارج النطاق.'],['صلاحيات ومستخدمون متقدمون','$180','أدوار وقواعد وصول متعددة.'],['إشعارات وبريد أو واتساب','+$150','حسب الخدمة وطريقة الربط.'],['ربط API أو نظام خارجي','+$200','بعد مراجعة التوثيق والمتطلبات.'],['تقارير ورسوم متقدمة','+$150','حسب المؤشرات والتصفية المطلوبة.']];
+const addon=a=>a.map(x=>`<div class="card"><span class="price">${x[1]}</span><h3>${T(x[0])}</h3><p>${T(x[2])}</p></div>`).join('');
+const H=s=>`<h2 style="margin:46px 0 8px">${T(s)}</h2>`;
+const cta=`<div class="c" style="margin-top:40px"><h3>${T('جاهز تبدأ مشروعك؟')}</h3><p>${T('احكِ لنا عن فكرتك وسنقترح عليك الحل المناسب وسعراً ومدة واضحين قبل البدء.')}</p><a class="btn" href="https://wa.me/201107977823">${T('تواصل عبر واتساب')}</a><a class="btn o" href="#contact">${T('كل وسائل التواصل')}</a></div>`;
+const cards=a=>`<div class="grid">${a.map(x=>`<div class="card"><h3>${T(x[0])}</h3><p>${T(x[1])}</p></div>`).join('')}</div>`;
+const faq=a=>a.map(x=>`<details class="card" style="margin:10px 0"><summary style="cursor:pointer;font-weight:700">${T(x[0])}</summary><p>${T(x[1])}</p></details>`).join('');
+const why=[['ابتكار','نحوّل الفكرة أو المشكلة التشغيلية إلى حل رقمي واضح، بدلاً من قوالب جاهزة بلا تفكير.'],['جودة','واجهات منظمة، بنية قابلة للتطوير، واختبار أساسي قبل التسليم.'],['سهولة الاستخدام','نصمم الأنظمة ليفهمها فريقك وعملاؤك بسرعة ودون تدريب طويل.'],['فهم حقيقي لهدفك','نبدأ من نشاطك وميزانيتك ومرحلة مشروعك، ثم نقترح الحجم المناسب للحل.']];
+const aud=[['الشركات والمؤسسات','مواقع تعريفية، لوحات تحكم، وأنظمة تشغيل مخصصة لإدارة العمل اليومي.'],['الأفراد وأصحاب المشاريع','صفحات هبوط ومتاجر إلكترونية بسيطة لبدء البيع والتعريف بالنشاط.'],['المدربون والمراكز التعليمية','منصات تعليمية بحسابات ودورات ودروس ومتابعة تقدم الطلاب.'],['أصحاب المواقع القائمة','تحسين سرعة الموقع وتصحيح الأخطاء البرمجية دون إعادة بناء كاملة.']];
+const stp=[['فهم النشاط','نستمع لفكرتك أو مشكلتك التشغيلية ونفهم هدفك وجمهورك.'],['تحديد النطاق','نحدد الصفحات أو الوحدات والوظائف المطلوبة بدقة.'],['السعر والمدة','نرسل سعراً نهائياً ومدة تنفيذ واضحة قبل البدء.'],['التنفيذ','نبني الحل حسب النطاق المتفق عليه.'],['التسليم والتطوير','نسلّم المشروع وننشره، ونوسّعه لاحقاً بإضافات حسب الحاجة.']];
+const stpH=`<div class="grid">${stp.map((x,i)=>`<div class="card"><span class="price">${i+1}</span><h3>${T(x[0])}</h3><p>${T(x[1])}</p></div>`).join('')}</div>`;
+const nav=[['home','الرئيسية'],['services','الخدمات'],['demos','النماذج'],['prices','الأسعار'],['contact','التواصل']];
+document.getElementById('nv').innerHTML=nav.map(n=>`<a href="#${n[0]}" data-n="${n[0]}">${T(n[1])}</a>`).join('');
+document.getElementById('app').innerHTML=`
+<div class="hero" data-page="home"><div class="w"><div class="tag">INNOVATION & EXCELLENCE<br>SOLUTIONS • GROWTH • PARTNERSHIP</div>
+<h1>YM — <span>${T('خدمات برمجية تبني فرقاً وأنظمة أفضل')}</span></h1>
+<p>${T('تصميم وتطوير حلول رقمية مخصصة للشركات والأفراد')}</p>
+<a class="btn" href="https://wa.me/201107977823">${T('تواصل مع YM')}</a><a class="btn o" href="#prices">${T('قائمة الأسعار المبدئية')}</a></div></div>
+<section data-page="home"><div class="w"><h2>${T('في سطور')}</h2>
+<p>${T('YM شركة خدمات برمجية تقدم حلولاً رقمية عملية تبدأ من صفحة هبوط بسيطة، وتصل إلى لوحات تحكم ومنصات مخصصة حسب احتياج العميل. هدف الشركة هو تحويل الفكرة أو المشكلة التشغيلية إلى واجهة واضحة ومنتج قابل للاستخدام والتطوير.')}</p>
+<div class="box"><b>${T('الرسالة:')}</b> ${T('نبني حلولاً رقمية تجمع بين الابتكار، الجودة، وسهولة الاستخدام، مع فهم حقيقي لهدف العميل وميزانيته ومرحلة مشروعه.')}</div>
+<div class="grid" style="margin-top:20px">${nav.slice(1).map(n=>`<a class="card" href="#${n[0]}" style="text-decoration:none;color:inherit;text-align:center"><h3>${T(n[1])}</h3></a>`).join('')}</div>
+${H('لماذا YM؟')}${cards(why)}${H('كيف نعمل')}${stpH}</div></section>
+<section data-page="services"><div class="w"><h2>${T('ماذا نقدم؟')}</h2><p class="sub"></p>
+<div class="grid">${svc.map(s=>`<div class="card"><h3>${T(s[0])}</h3><p>${T(s[1])}</p><p>${T(s[4])}</p></div>`).join('')}</div>
+${H('لمن نخدم')}${cards(aud)}</div></section>
+<section data-page="demos"><div class="w"><h2>${T('نماذج العرض التجريبية')}</h2>
+<div class="box">${T('تنبيه مهم للزائر: النماذج التالية هي مشاريع Demo تجريبية للعرض صممت لإظهار طريقة التفكير والقدرة على بناء أنظمة مختلفة. البيانات المعروضة تجريبية ومحلية وليست بيانات عملاء حقيقية، ويمكن تخصيص كل فكرة لتناسب نشاط العميل واحتياجاته.')}</div>
+<div class="grid">${rows(demo,(d,i)=>`<div class="card"><span class="tag">0${i+1}</span><h3>${d[0]}</h3><p><b>${T(d[1])}</b></p><p>${T(d[2])}</p><p>${T(d[3])}</p><a class="l" href="${d[4]}" target="_blank" rel="noopener">${T('رابط المعاينة المباشرة')}</a></div>`)}</div>
+<div class="box">${T('طريقة عرض النماذج: تظهر النماذج كأعمال مختارة مع عبارة «يمكن تخصيص هذا النظام لنشاطك». هذه نماذج من طريقة عمل YM؛ نبدأ من فهم نشاطك، ثم نحول العمليات اليومية إلى نظام يناسب فريقك وطريقة تشغيلك.')}</div>
+${H('كيف نحوّل النموذج إلى نظامك؟')}${cards([['من نموذج إلى نظامك','نأخذ فكرة النموذج الأقرب لنشاطك ونعدّل الوحدات والحالات والتقارير عليها.'],['بياناتك أنت','نستبدل البيانات التجريبية ببيانات نشاطك الحقيقية.'],['قابل للتوسع','نبدأ بنطاق صغير ثم نضيف وحدات وصلاحيات وتكاملات لاحقاً.']])}</div></section>
+<section data-page="prices"><div class="w"><h2>${T('قائمة الأسعار المبدئية')}</h2>
+<p class="sub">${T('الأسعار بداية إرشادية بالدولار لتسهيل فهم نطاق كل خدمة. السعر النهائي يعتمد على عدد الصفحات أو الوحدات، مستوى التخصيص، وجود Backend أو قاعدة بيانات، التكاملات، ونطاق الاختبارات. يجوز الدفع بالجنيه المصري وفق سعر الصرف المتفق عليه وقت الاتفاق.')}</p>
+${tbl(['الخدمة','السعر المبدئي','المدة','يشمل السعر عادةً'],rows(svc,s=>`<tr><td><b>${T(s[0])}</b></td><td class="p">${s[2]}</td><td>${T(s[3])}</td><td>${T(s[4])}</td></tr>`))}
+<div class="box"><b>${T('ملاحظة التسعير:')}</b> ${T('الأسعار تقديرية لبداية التفاوض وليست عرضاً ملزماً. قبل التنفيذ يتم تحديد النطاق بدقة، ثم إرسال سعر نهائي ومدة واضحة. أي طلب خارج النطاق المتفق عليه يضاف له سعر مستقل بعد موافقة العميل.')}</div>
+<h2 style="margin-top:40px">${T('نطاق الخدمات الكبيرة والإضافات')}</h2>
+<h3 class="g">1. ${T('المنصة التعليمية — باقة البداية ($1,200)')}</h3>
+<p>${T('تشمل الباقة الأولى نموذجاً قابلاً للعرض والتطوير يحتوي على حسابات مستخدمين، أدوار أساسية، إنشاء الدورات، إضافة الدروس، صفحة مشاهدة، متابعة تقدم الطالب، ولوحة إدارة أولية. لا تشمل تطبيقات الهاتف الأصلية، بث فيديو مخصص، نظام امتحانات متقدم، بوابة دفع كاملة، أو استضافة مدفوعة ما لم يتم الاتفاق عليها.')}</p>
+<div class="grid">${addon(edu)}</div>
+<h3 class="g">2. ${T('لوحة التحكم — باقة البداية ($750)')}</h3>
+<p>${T('تشمل الباقة الأولى Dashboard مخصصة حتى خمس وحدات تشغيل، مثل الطلبات والعملاء والموظفين والتقارير والإعدادات، مع حالات واضحة وتفاعل أساسي. إذا احتاج العميل Backend كاملاً، حسابات متعددة، صلاحيات دقيقة، إشعارات، أو ربطاً بقاعدة بيانات، يحدد السعر بعد تفصيل النطاق.')}</p>
+<div class="grid">${addon(dash)}</div>
+${H('ما الذي يؤثر على السعر النهائي؟')}${cards([['عدد الصفحات أو الوحدات','كلما زاد النطاق زاد وقت العمل والسعر.'],['مستوى التخصيص','التصميم والوظائف المخصصة تختلف عن القوالب الأساسية.'],['Backend وقاعدة البيانات','وجودهما يحدد حجم العمل والتكلفة.'],['التكاملات','بوابات الدفع والإشعارات وربط API بأنظمة خارجية.'],['نطاق الاختبارات','عمق الاختبار قبل التسليم حسب حجم المشروع.']])}${cta}</div></section>
+<section data-page="contact"><div class="w"><div class="c"><h2>${T('التواصل والهوية الرقمية')}</h2>
+<p class="sub">${T('عندك فكرة أو عملية تحتاج إلى تنظيم؟ احكِ لنا عن نشاطك، وسنقترح عليك الشكل المناسب للحل، من صفحة تعريفية بسيطة إلى نظام تشغيل مخصص.')}</p>
+<a class="num" href="tel:+201107977823">01107977823</a>
+<a class="btn" href="https://wa.me/201107977823">WhatsApp</a><a class="btn o" href="tel:+201107977823">${T('الهاتف')}</a>
+</div>
+<h3 class="g">${T('بيانات التواصل')}</h3>
+${tbl(['القناة','البيانات / الرابط'],[['الهاتف','01107977823'],['واتساب','01107977823 — '+'مناسب للتواصل السريع وطلب عرض مبدئي.'],['تيليجرام','01107977823 · t.me/ymdeveloper'],['فيسبوك','facebook.com/share/1FQ1aZ9jb9'],['قناة واتساب','whatsapp.com/channel/0029VbENA3kH5JM04oNfH40y']].map(r=>`<tr><td><b>${T(r[0])}</b></td><td style="direction:ltr;text-align:start">${r[1].includes('—')?r[1].split(' — ')[0]+' — '+T(r[1].split(' — ')[1]):r[1]}</td></tr>`).join(''))}
+<h3 class="g">${T('متطلبات التنفيذ قبل إطلاق الموقع')}</h3>
+${tbl(['المطلوب','التفاصيل','الحالة'],[['اسم النطاق','اختيار دومين رسمي مناسب للشركة وربطه بالاستضافة.','مطلوب'],['بيانات التواصل','إضافة الرقم، واتساب، القنوات الاجتماعية، وأي بريد مهني.','متوفر'],['الهوية','الشعار الحالي، الألوان الرسمية، وأسلوب الصور أو الأيقونات.','متوفر جزئياً'],['صور النماذج','لقطات نظيفة للنماذج الثلاثة وروابط المعاينة.','مطلوب'],['نموذج التواصل','تحديد الجهة التي تستقبل الرسائل وطريقة الرد.','مطلوب'],['المحتوى النهائي','مراجعة الصياغة والأسعار واعتمادها قبل النشر النهائي.','مطلوب']].map(r=>`<tr><td><b>${T(r[0])}</b></td><td>${T(r[1])}</td><td>${T(r[2])}</td></tr>`).join(''))}
+${H('أسئلة شائعة')}${faq([['كيف أطلب عرضاً مبدئياً؟','راسلنا على واتساب 01107977823 واحكِ لنا عن نشاطك وما تحتاجه.'],['هل أحتاج إلى معرفة تقنية؟','لا، نشرح لك الخيارات بوضوح ونقترح الشكل المناسب لمشروعك.']])}
+</div></section>`;
+
+const LG='ar en fr es de it pt ru tr fa ur hi bn zh ja ko id ms th vi nl pl uk ro el he sv no da fi cs hu bg sr hr sk sl lt lv et sw am ha tl ta te mr ne ps ku'.split(' ');
+const RTL=['ar','fa','ur','he','ps'];
+const sel=document.getElementById('lg'),st=document.getElementById('st');
+const nm=(c,l)=>{try{return new Intl.DisplayNames([l],{type:'language'}).of(c)}catch(e){return c}};
+sel.innerHTML=LG.map(c=>`<option value="${c}">${nm(c,c)}</option>`).join('');
+let sample=null;
+(async()=>{try{sample=await window.claude?.use('sample')}catch(e){}})();
+const els=[...document.querySelectorAll('[data-t]')];els.forEach(e=>e.dataset.o=e.textContent);
+const say=m=>{st.textContent=m;st.style.display=m?'block':'none'};
+const dir=c=>{document.documentElement.lang=c;document.documentElement.dir=RTL.includes(c)?'rtl':'ltr'};
+function put(a){els.forEach((e,i)=>e.textContent=a[i])}
+async function go(c){
+ if(c==='ar'){put(els.map(e=>e.dataset.o));dir(c);say('');return}
+ let a=null;try{a=JSON.parse(localStorage.getItem('ym_'+c))}catch(e){}
+ if(!a){
+  if(!sample){sel.value=document.documentElement.lang;say('الترجمة التلقائية غير متاحة في هذا العرض / Auto-translation unavailable here');return}
+  say('… '+nm(c,'en'));a=[];
+  try{const src=els.map(e=>e.dataset.o);
+   for(let i=0;i<src.length;i+=40){const ch=src.slice(i,i+40);
+    const r=await sample.json('Translate each string in this JSON array from Arabic into '+nm(c,'en')+' (language code '+c+'). Keep brand names (YM, Fixly Operations, SouqFlow, Nabd Business), numbers, and terms like SEO, API, SLA, Dashboard, Backend, Demo, CTA, Workflow unchanged. Return ONLY a JSON array with exactly '+ch.length+' strings in the same order.\n'+JSON.stringify(ch));
+    if(!Array.isArray(r)||r.length!==ch.length)throw 0;a=a.concat(r.map(String))}
+   try{localStorage.setItem('ym_'+c,JSON.stringify(a))}catch(e){}
+  }catch(e){sel.value=document.documentElement.lang;say('تعذرت الترجمة، حاول مرة أخرى / Translation failed, try again');return}
+ }
+ put(a);dir(c);say('');
+}
+const th=document.getElementById('th');
+const setTheme=t=>{document.documentElement.dataset.theme=t;th.textContent=t==='dark'?'☀️':'🌙';try{localStorage.setItem('ym_theme',t)}catch(e){}};
+let t0='dark';try{t0=localStorage.getItem('ym_theme')||'dark'}catch(e){}
+setTheme(t0);th.onclick=()=>setTheme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+let tok=0;
+const apply=m=>els.forEach(e=>{e.textContent=m[e.dataset.o]??e.dataset.o});
+async function go(c){
+ const my=++tok;
+ if(c==='ar'){put(els.map(e=>e.dataset.o));dir(c);say('');return}
+ const u=[...new Set(els.map(e=>e.dataset.o))];
+ let m=null;try{m=JSON.parse(localStorage.getItem('ym2_'+c))}catch(e){}
+ m=m||{};
+ if(u.every(s=>s in m)){apply(m);dir(c);say('');return}
+ if(!sample){sel.value=document.documentElement.lang;say('الترجمة التلقائية غير متاحة في هذا العرض / Auto-translation unavailable here');return}
+ apply(m);dir(c);say('… '+nm(c,'en'));
+ const cur=location.hash.slice(1)||'home';
+ const vis=new Set(els.filter(e=>{const p=e.closest('[data-page]');return !p||p.dataset.page===cur}).map(e=>e.dataset.o));
+ const todo=u.filter(s=>!(s in m)),a=todo.filter(s=>vis.has(s)),b=todo.filter(s=>!vis.has(s)),ch=[];
+ for(let i=0;i<a.length;i+=30)ch.push(a.slice(i,i+30));
+ for(let i=0;i<b.length;i+=30)ch.push(b.slice(i,i+30));
+ let fail=0;
+ const run=async(x,t=0)=>{
+  try{const r=await sample.json('Translate this JSON array from Arabic to '+nm(c,'en')+' ('+c+'). Keep YM, brand names, numbers, $ prices and terms like SEO, API, SLA, Dashboard, Backend, Demo, CTA, Workflow unchanged. Output ONLY a JSON array of exactly '+x.length+' strings, same order.\n'+JSON.stringify(x),{modelTier:'quick'});
+   if(!Array.isArray(r)||r.length!==x.length)throw 0;
+   if(my!==tok)return;x.forEach((s,i)=>m[s]=String(r[i]));apply(m)}
+  catch(e){if(t<1&&my===tok){await new Promise(z=>setTimeout(z,1500));return run(x,1)}fail++}
+ };
+ if(ch.length)await run(ch[0]);
+ await Promise.all(ch.slice(1).map(x=>run(x)));
+ if(my!==tok)return;
+ try{localStorage.setItem('ym2_'+c,JSON.stringify(m))}catch(e){}
+ say(fail?'بعض النصوص لم تُترجم، أعد المحاولة / Some text not translated, try again':'');
+}
+sel.onchange=()=>go(sel.value);
+const pg=[...document.querySelectorAll('[data-page]')];
+document.querySelectorAll('td').forEach(td=>{if(!td.querySelector('[data-t]')&&/(t\.me|facebook\.com|whatsapp\.com)\//.test(td.textContent))td.innerHTML=td.textContent.replace(/((t\.me|facebook\.com|whatsapp\.com)\/\S+)/,'<a class="l" href="https://$1">$1</a>')});
+function route(){const h=location.hash.slice(1),k=nav.some(n=>n[0]===h)?h:'home';
+ pg.forEach(e=>e.classList.toggle('on',e.dataset.page===k));
+ document.querySelectorAll('#nv a').forEach(a=>a.classList.toggle('on',a.dataset.n===k));
+ window.scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+(async()=>{
+ let sm=null;try{sm=await window.claude?.use('sample')}catch(e){}
+ if(!sm)return;
+ const KB='You are YM AI, the AI assistant on the website of YM (Innovation & Excellence), an Egyptian software company that builds custom websites, online stores, dashboards, learning platforms and mobile apps. Your name is YM AI; if asked about the technology or model behind you, say you are YM\'s AI assistant and that you do not have details about it. Answer ONLY about YM, briefly and warmly, in the SAME language the visitor writes in (default: Arabic, friendly Egyptian tone). Never invent prices, dates, clients or guarantees. Prices are indicative starting prices in USD; the final price and duration are set after the scope is defined; payment in Egyptian pounds is allowed at the exchange rate agreed at the time. For quotes or orders, direct the visitor to WhatsApp 01107977823 (https://wa.me/201107977823) or Telegram t.me/ymdeveloper.\nServices (name: price, duration, includes):\n'+svc.map(s=>s[0]+': '+s[2]+', '+s[3]+', '+s[4]).join('\n')+'\nEducational platform add-ons:\n'+edu.map(x=>x[0]+' '+x[1]+' ('+x[2]+')').join('\n')+'\nDashboard add-ons:\n'+dash.map(x=>x[0]+' '+x[1]+' ('+x[2]+')').join('\n')+'\nDemo projects (fake demo data): '+demo.map(d=>d[0]+' ('+d[1]+') '+d[4]).join('; ')+'\nIf asked about anything not listed here, say you are not sure and suggest WhatsApp.';
+ const box=document.createElement('div');box.id='ai';
+ box.innerHTML='<div id="ap"><div id="ah"><span>YM AI</span><button id="ax" aria-label="Close">✕</button></div><div id="am"></div><div id="ac"></div><div id="af"><input id="ai_in" maxlength="400" placeholder="اكتب سؤالك... / Ask us..."><button id="as">➤</button></div></div><button id="ab" aria-label="AI assistant">💬</button>';
+ document.body.appendChild(box);
+ const $=i=>document.getElementById(i),am=$('am'),inp=$('ai_in'),hist=[];let busy=false;
+ const add=(c,t)=>{const d=document.createElement('div');d.className='m '+c;d.textContent=t;am.appendChild(d);am.scrollTop=am.scrollHeight;return d};
+ add('a','أهلاً! أنا YM AI، المساعد الذكي للشركة. اسألني عن الخدمات والأسعار والنماذج. / Hi! Ask me about our services and prices.');
+ async function ask(q){
+  q=q.trim();if(!q||busy)return;busy=true;inp.value='';$('ac').style.display='none';
+  add('u',q);hist.push({role:'user',content:q});const out=add('a','…');
+  const h=hist.slice(-9),input=[{role:'user',content:KB+'\n\n---\nVisitor: '+h[0].content}].concat(h.slice(1));
+  try{const r=await sm(input,{cache:false,modelTier:'quick',onText:({text})=>{out.textContent=text;am.scrollTop=am.scrollHeight}});
+   out.textContent=r.text;hist.push({role:'assistant',content:r.text})}
+  catch(e){hist.pop();out.textContent=(e&&e.code==='rate_limited')?'من فضلك انتظر لحظات ثم أعد المحاولة / Please wait a moment.':'تعذر الرد الآن، تواصل معنا على واتساب 01107977823 / Unavailable, please WhatsApp us.'}
+  busy=false}
+ ['كام سعر موقع تعريفي؟','عايز متجر إلكتروني، تنصحني بإيه؟','إزاي أبدأ معاكم؟'].forEach(t=>{const b=document.createElement('button');b.textContent=t;b.onclick=()=>ask(t);$('ac').appendChild(b)});
+ $('ab').onclick=()=>$('ap').classList.toggle('o');$('ax').onclick=()=>$('ap').classList.remove('o');
+ $('as').onclick=()=>ask(inp.value);inp.onkeydown=e=>{if(e.key==='Enter')ask(inp.value)};
+})();
+</script>
+</body>
+</html>
